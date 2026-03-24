@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Contact & Booking | High Wing Weddings & Event Planners</title>
+
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "media",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#14b866",
+                        "background-light": "#f6f8f7",
+                        "background-dark": "#112119",
+                    },
+                    fontFamily: {
+                        "display": ["Work Sans"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "High Wing Weddings & Event Planners",
+      "image": "https://cdn.jsdelivr.net/gh/Kolparker/High-Wing-Weddings-Event-Planners/2024-06-18.webp",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Housing Board Shopping Complex, D-03, opp. Dainik Bhaskar Building, near LIG Gurudwara, Press Complex",
+        "addressLocality": "Indore",
+        "addressRegion": "MP",
+        "postalCode": "452011",
+        "addressCountry": "IN"
+      },
+      "url": "https://instagram.com/highwingevent",
+      "telephone": "+917974297896",
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "reviewCount": "22"
+      },
+      "priceRange": "$$"
+    }
+    </script>
+    <style>
+        body { font-family: 'Work Sans', sans-serif; }
+        .sticky-nav { position: sticky; top: 0; z-index: 50; }
+        .glass-effect { backdrop-filter: blur(12px); }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 antialiased font-display">
+
+    <header class="sticky-nav w-full border-b border-primary/10 bg-background-light/80 dark:bg-background-dark/80 glass-effect relative">
+        <div class="max-w-[1200px] mx-auto px-6 py-4 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-primary text-white">
+                    <span class="material-symbols-outlined">auto_awesome</span>
+                </div>
+                <h1 class="text-xl font-bold tracking-tight">HIGH WING <span class="text-primary">EVENTS</span></h1>
+            </div>
+
+            <nav class="hidden md:flex items-center gap-8">
+                <a class="text-sm font-medium hover:text-primary transition-colors" href="index.html">Home</a>
+                <a class="text-sm font-medium hover:text-primary transition-colors" href="services.html">Services</a>
+                <a class="text-sm font-medium hover:text-primary transition-colors" href="portfolio.html">Portfolio</a>
+                <a class="text-sm font-medium text-primary underline underline-offset-4" href="contact.html">Contact</a>
+            </nav>
+
+            <div class="flex items-center gap-4">
+                <button id="mobile-menu-btn" class="md:hidden p-2 text-slate-900 dark:text-slate-100 focus:outline-none">
+                    <span class="material-symbols-outlined">menu</span>
+                </button>
+                <a href="contact.html" class="hidden md:block bg-primary hover:bg-primary/90 text-white px-6 py-2.5 rounded-lg text-sm font-bold transition-all shadow-lg shadow-primary/20 text-center">
+                    Book Now
+                </a>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-background-light dark:bg-background-dark border-t border-primary/10 w-full absolute left-0 top-full shadow-lg">
+            <nav class="flex flex-col px-4 pt-2 pb-4 space-y-2">
+                <a class="block px-3 py-2 rounded-md text-base font-semibold hover:bg-primary/10 hover:text-primary transition-colors" href="index.html">Home</a>
+                <a class="block px-3 py-2 rounded-md text-base font-semibold hover:bg-primary/10 hover:text-primary transition-colors" href="services.html">Services</a>
+                <a class="block px-3 py-2 rounded-md text-base font-semibold hover:bg-primary/10 hover:text-primary transition-colors" href="portfolio.html">Portfolio</a>
+                <a class="block px-3 py-2 rounded-md text-base font-semibold text-primary bg-primary/10" href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="min-h-screen flex flex-col">
+        <section class="py-16 md:py-24 px-6 bg-gradient-to-b from-primary/5 to-transparent relative">
+            <div class="max-w-[1200px] mx-auto text-center relative z-10">
+                <h1 class="text-4xl md:text-6xl font-black tracking-tight mb-6">Get In Touch</h1>
+                <p class="text-slate-600 dark:text-slate-400 text-lg max-w-2xl mx-auto">
+                    Let's bring your dream event to life. Whether it's a grand wedding or a corporate gala, we're here to manage every detail.
+                </p>
+            </div>
+        </section>
+
+        <section class="max-w-[1200px] mx-auto px-6 pb-24 w-full flex-grow">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                
+                <div class="bg-white dark:bg-slate-900/40 p-8 md:p-10 rounded-xl border border-primary/10 shadow-sm">
+                    <h2 class="text-2xl font-bold mb-2">Send an Inquiry</h2>
+                    <p class="text-slate-500 text-sm mb-8">Fill out the form below to instantly chat with our team via WhatsApp.</p>
+                    
+                    <form class="space-y-6" id="booking-form">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div class="flex flex-col gap-2">
+                                <label class="text-sm font-semibold text-slate-700 dark:text-slate-300" for="userName">Full Name</label>
+                                <input id="userName" class="w-full bg-slate-50 dark:bg-slate-800 border border-primary/10 rounded-lg p-3 text-sm focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all outline-none" placeholder="John Doe" required="" type="text"/>
+                            </div>
+                            <div class="flex flex-col gap-2">
+                                <label class="text-sm font-semibold text-slate-700 dark:text-slate-300" for="userEmail">Email Address</label>
+                                <input id="userEmail" class="w-full bg-slate-50 dark:bg-slate-800 border border-primary/10 rounded-lg p-3 text-sm focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all outline-none" placeholder="john@example.com" required="" type="email"/>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div class="flex flex-col gap-2">
+                                <label class="text-sm font-semibold text-slate-700 dark:text-slate-300" for="userPhone">Phone Number</label>
+                                <input id="userPhone" class="w-full bg-slate-50 dark:bg-slate-800 border border-primary/10 rounded-lg p-3 text-sm focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all outline-none" placeholder="+91 79742 97896" required="" type="tel"/>
+                            </div>
+                            <div class="flex flex-col gap-2">
+                                <label class="text-sm font-semibold text-slate-700 dark:text-slate-300" for="eventDate">Event Date</label>
+                                <input id="eventDate" class="w-full bg-slate-50 dark:bg-slate-800 border border-primary/10 rounded-lg p-3 text-sm focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all outline-none" required="" type="date"/>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div class="flex flex-col gap-2">
+                                <label class="text-sm font-semibold text-slate-700 dark:text-slate-300" for="eventType">Event Type</label>
+                                <select id="eventType" class="w-full bg-slate-50 dark:bg-slate-800 border border-primary/10 rounded-lg p-3 text-sm focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all outline-none">
+                                    <option value="Wedding">Wedding</option>
+                                    <option value="Corporate Gala">Corporate Gala</option>
+                                    <option value="Private Party">Private Party</option>
+                                    <option value="Product Launch">Product Launch</option>
+                                    <option value="Other">Other</option>
+                                </select>
+                            </div>
+                            <div class="flex flex-col gap-2">
+                                <label class="text-sm font-semibold text-slate-700 dark:text-slate-300" for="estimatedBudget">Estimated Budget</label>
+                                <select id="estimatedBudget" class="w-full bg-slate-50 dark:bg-slate-800 border border-primary/10 rounded-lg p-3 text-sm focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all outline-none">
+                                    <option value="₹1 Lakh - ₹5 Lakhs">₹1 Lakh - ₹5 Lakhs</option>
+                                    <option value="₹5 Lakhs - ₹15 Lakhs">₹5 Lakhs - ₹15 Lakhs</option>
+                                    <option value="₹15 Lakhs - ₹30 Lakhs">₹15 Lakhs - ₹30 Lakhs</option>
+                                    <option value="₹30 Lakhs+">₹30 Lakhs+</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="flex flex-col gap-2">
+                            <label class="text-sm font-semibold text-slate-700 dark:text-slate-300" for="userMessage">Your Message</label>
+                            <textarea id="userMessage" class="w-full bg-slate-50 dark:bg-slate-800 border border-primary/10 rounded-lg p-3 text-sm focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all outline-none" placeholder="Tell us more about your vision..." rows="4"></textarea>
+                        </div>
+
+                        <button class="w-full bg-primary text-white py-4 rounded-xl font-bold text-base shadow-lg shadow-primary/20 hover:shadow-primary/30 transform active:scale-[0.98] transition-all" type="submit">
+                            Send Booking Request via WhatsApp
+                        </button>
+                    </form>
+                </div>
+
+                <div class="flex flex-col gap-10">
+                    <div>
+                        <h2 class="text-2xl font-bold mb-8">Contact Information</h2>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div class="p-6 rounded-xl border border-primary/10 bg-white dark:bg-slate-900/50 hover:border-primary/40 transition-colors">
+                                <span class="material-symbols-outlined text-primary mb-3">call</span>
+                                <h3 class="font-bold text-base mb-1">Phone</h3>
+                                <p class="text-sm text-slate-500">+91 79742 97896</p>
+                            </div>
+                            <div class="p-6 rounded-xl border border-primary/10 bg-white dark:bg-slate-900/50 hover:border-primary/40 transition-colors">
+                                <span class="material-symbols-outlined text-primary mb-3">chat</span>
+                                <h3 class="font-bold text-base mb-1">WhatsApp</h3>
+                                <p class="text-sm text-slate-500">Live Chat Available</p>
+                            </div>
+                            <div class="p-6 rounded-xl border border-primary/10 bg-white dark:bg-slate-900/50 hover:border-primary/40 transition-colors col-span-1 sm:col-span-2">
+                                <span class="material-symbols-outlined text-primary mb-3">location_on</span>
+                                <h3 class="font-bold text-base mb-1">Office Location</h3>
+                                <p class="text-sm text-slate-500 text-wrap">Housing Board Shopping Complex, D-03, opp. Dainik Bhaskar Building, near LIG Gurudwara, Press Complex, Indore, MP 452011</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-primary/10 p-8 rounded-xl flex flex-col md:flex-row items-center justify-between gap-6">
+                        <div>
+                            <h3 class="font-bold text-lg">Prefer WhatsApp?</h3>
+                            <p class="text-sm text-slate-600 dark:text-slate-400">Chat with our planners directly for a faster response.</p>
+                        </div>
+                        <a class="flex items-center gap-2 bg-primary text-white px-6 py-3 rounded-lg font-bold hover:bg-primary/90 transition-all whitespace-nowrap shadow-lg shadow-primary/20" href="https://wa.me/917974297896" target="_blank" rel="noopener noreferrer">
+                            <span class="material-symbols-outlined">chat</span>
+                            Chat Now
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-background-light dark:bg-background-dark pt-20 pb-10 px-4 border-t border-primary/10 mt-auto">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+            <div class="col-span-1 md:col-span-1">
+                <div class="flex items-center gap-2 mb-6">
+                    <span class="material-symbols-outlined text-primary text-3xl">auto_awesome</span>
+                    <span class="text-xl font-extrabold tracking-tight">HIGH WING <span class="text-primary">EVENTS</span></span>
+                </div>
+                <p class="opacity-70 mb-6">Indore's highly rated event planning and management service, delivering flawless, super-organized events.</p>
+                <div class="flex gap-4">
+                    <a class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all" href="https://instagram.com/highwingevent">
+                        <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+                    </a>
+                </div>
+            </div>
+
+            <div>
+                <h4 class="font-black text-lg mb-6">Quick Links</h4>
+                <ul class="space-y-4 opacity-70">
+                    <li><a class="hover:text-primary transition-colors" href="index.html">Home</a></li>
+                    <li><a class="hover:text-primary transition-colors" href="portfolio.html">Portfolio</a></li>
+                    <li><a class="hover:text-primary transition-colors" href="services.html">Services</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="font-black text-lg mb-6">Our Services</h4>
+                <ul class="space-y-4 opacity-70">
+                    <li><a class="hover:text-primary transition-colors" href="services.html">Wedding Planning</a></li>
+                    <li><a class="hover:text-primary transition-colors" href="services.html">Corporate Events</a></li>
+                    <li><a class="hover:text-primary transition-colors" href="services.html">Social Parties</a></li>
+                    <li><a class="hover:text-primary transition-colors" href="services.html">Decor & Catering</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="font-black text-lg mb-6">Contact Us</h4>
+                <ul class="space-y-4 opacity-70">
+                    <li class="flex items-start gap-3">
+                        <span class="material-symbols-outlined text-primary">location_on</span>
+                        <span>Housing Board Shopping Complex, D-03, <br />opp. Dainik Bhaskar Building, near LIG Gurudwara, <br />Press Complex, Indore, MP 452011</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-primary">call</span>
+                        <a href="tel:+917974297896" class="hover:text-primary transition-colors">+91 79742 97896</a>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-primary">mail</span>
+                        <span>info@highwingevents.com</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto pt-10 border-t border-primary/10 flex flex-col md:flex-row justify-center items-center gap-4 text-sm opacity-50">
+            <p>© 2026 High Wing Weddings & Event Planners. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const form = document.getElementById('booking-form');
+            
+            form.addEventListener('submit', (e) => {
+                e.preventDefault(); // Prevent page reload
+                
+                // Get form values
+                const name = document.getElementById('userName').value;
+                const email = document.getElementById('userEmail').value;
+                const phone = document.getElementById('userPhone').value;
+                const date = document.getElementById('eventDate').value;
+                const type = document.getElementById('eventType').value;
+                const budget = document.getElementById('estimatedBudget').value;
+                const message = document.getElementById('userMessage').value;
+                
+                // Construct WhatsApp message
+                let whatsappMsg = `*New Event Inquiry!* 🎉%0A%0A`;
+                whatsappMsg += `*Name:* ${name}%0A`;
+                whatsappMsg += `*Email:* ${email}%0A`;
+                whatsappMsg += `*Phone:* ${phone}%0A`;
+                whatsappMsg += `*Event Date:* ${date}%0A`;
+                whatsappMsg += `*Event Type:* ${type}%0A`;
+                whatsappMsg += `*Estimated Budget:* ${budget}%0A%0A`;
+                
+                if (message) {
+                    whatsappMsg += `*Message/Vision:* %0A${message}`;
+                }
+                
+                // Direct to WhatsApp
+                const whatsappNumber = "917974297896"; // High Wing Events Number
+                const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${whatsappMsg}`;
+                
+                window.open(whatsappUrl, '_blank');
+            });
+        });
+    </script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const menuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            
+            menuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            const mobileLinks = mobileMenu.querySelectorAll('a');
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                });
+            });
+        });
+    </script>
+</body>
+</html>
